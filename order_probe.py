@@ -59,10 +59,15 @@ def predict(word, singles, corrections):
     return base, ordered
 
 
-def run(switch_count):
+def language(switch_count):
     lamps = [()] + [(i,) for i in range(WIDTH)] + list(combinations(range(WIDTH), 2))
     gates = [(LAMP, term) for term in lamps] + [(i, ()) for i in range(switch_count)]
     random.Random(SEED).shuffle(gates)
+    return lamps, gates
+
+
+def run(switch_count):
+    lamps, gates = language(switch_count)
     singles, corrections = fit(len(gates), lambda word: observe(gates, word))
     quadratic = gates.index((LAMP, (0, 1)))
     flips = [gates.index((i, ())) for i in range(switch_count)]

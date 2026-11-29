@@ -6,6 +6,8 @@ Give a reader a few short programs and the bit streams they produce. Then give i
 
 **Experiment 2.** [When does order start to matter?](ORDER.md) A seven-probe reader fits the effect of putting one button before another. The same rule predicts 192/192 held-out streams with one movable address bit and 122/192 with two. One wrong program choice reaches the independent audit.
 
+**Experiments 3–4.** [Learning from a failed prediction](RESIDUALS.md) isolates two three-press interactions and tests them on fresh programs up to 64 presses. The error-trained reader improved from 314/384 to 384/384 exact stream predictions. A hand-designed baseline learned the same terms in two additional queries.
+
 ## Run it
 
 Python 3.10 or later, standard library only.
