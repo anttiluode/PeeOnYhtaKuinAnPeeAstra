@@ -8,6 +8,8 @@ Give a reader a few short programs and the bit streams they produce. Then give i
 
 **Experiments 3–4.** [Learning from a failed prediction](RESIDUALS.md) isolates two three-press interactions and tests them on fresh programs up to 64 presses. The error-trained reader improved from 314/384 to 384/384 exact stream predictions. A hand-designed baseline learned the same terms in two additional queries.
 
+**Experiment 5.** [Reconstructing a program from selected inputs](PROBES.md) crosses the two repositories on the same 384-state board. Four input observations determine every transformation at two address bits. At eight bits, 37 observations sufficed for all 72 held-out programs. A lamp-feedback control exposes the family assumption.
+
 ## Run it
 
 Python 3.10 or later, standard library only.
