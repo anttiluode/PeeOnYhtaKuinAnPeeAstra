@@ -2,6 +2,8 @@
 
 Give a reader a few short programs and the bit streams they produce. Then give it a longer program's output, hide the program, and ask for any sequence of operations that reproduces that output. This repository starts with a language where we can check every answer exactly.
 
+[**Read the six-experiment write-up**](EXPERIMENTS.md) for the path from short demonstrations to the exact cost of checking a decoder’s assumptions, including the comparison with the companion project.
+
 **Experiment 1.** A reader trained only on programs of length two and three reconstructed 144 of 144 held-out transformations. A bidirectional breadth-first search using the same learned operation signatures reconstructed 108 within its budget. Both used the complete output stream. The reader was given the XOR composition rule and learned the effect of each numbered operation.
 
 **Experiment 2.** [When does order start to matter?](ORDER.md) A seven-probe reader fits the effect of putting one button before another. The same rule predicts 192/192 held-out streams with one movable address bit and 122/192 with two. One wrong program choice reaches the independent audit.
@@ -60,4 +62,4 @@ Across the three widths, the reader returned no program for 36 random truth tabl
 
 The two-switch gates already depend nonlinearly on the address. Their effects still add by XOR across button presses. The experiment measures the benefit of learning within that algebra. A full stream costs exponentially many bits in address width, and training starts over at each width. The search comparison measures behavior on this finite family and budget. It supplies no worst-case complexity result about P versus NP.
 
-The next experiment can make one button change an address switch that another button reads. The order of those two operations can then change the result. That gives a direct test of whether a reader can detect where its learned signatures stop predicting compositions and acquire an order-sensitive rule.
+[Experiment 2](ORDER.md) follows what happened when one button began changing a switch that another button reads.
