@@ -4,6 +4,8 @@ Give a reader a few short programs and the bit streams they produce. Then give i
 
 **Experiment 1.** A reader trained only on programs of length two and three reconstructed 144 of 144 held-out transformations. A bidirectional breadth-first search using the same learned operation signatures reconstructed 108 within its budget. Both used the complete output stream. The reader was given the XOR composition rule and learned the effect of each numbered operation.
 
+**Experiment 2.** [When does order start to matter?](ORDER.md) A seven-probe reader fits the effect of putting one button before another. The same rule predicts 192/192 held-out streams with one movable address bit and 122/192 with two. One wrong program choice reaches the independent audit.
+
 ## Run it
 
 Python 3.10 or later, standard library only.
