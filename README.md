@@ -10,6 +10,8 @@ Give a reader a few short programs and the bit streams they produce. Then give i
 
 **Experiment 5.** [Reconstructing a program from selected inputs](PROBES.md) crosses the two repositories on the same 384-state board. Four input observations determine every transformation at two address bits. At eight bits, 37 observations sufficed for all 72 held-out programs. A lamp-feedback control exposes the family assumption.
 
+**Experiment 6.** [What does it cost to trust the four-probe reader?](FAMILY.md) On the two-address-bit board, identifying a promised B2 transformation takes four observations. Testing that promise takes six in the worst case. Identifying an arbitrary reversible transformation takes seven. The membership policies were audited on all 40,320 permutations.
+
 ## Run it
 
 Python 3.10 or later, standard library only.

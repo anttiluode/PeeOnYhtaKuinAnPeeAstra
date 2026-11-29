@@ -1,0 +1,172 @@
+{
+  "a2_readout_depths": {
+    "address_bits": {
+      "longest": 1,
+      "nonzero_functions_by_depth": [
+        2,
+        1
+      ]
+    },
+    "lamp_bit": {
+      "longest": 3,
+      "nonzero_functions_by_depth": [
+        1,
+        4,
+        3,
+        1
+      ]
+    },
+    "all_coordinate_bits": {
+      "longest": 3,
+      "nonzero_functions_by_depth": [
+        3,
+        4,
+        3,
+        1
+      ]
+    },
+    "one_hot": {
+      "longest": 5,
+      "nonzero_functions_by_depth": [
+        8,
+        12,
+        9,
+        6,
+        3,
+        1
+      ]
+    }
+  },
+  "family_size": 384,
+  "feedback_world_size": 40320,
+  "fixed_panels": [
+    {
+      "inputs": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "family_signatures": 384,
+      "indistinguishable_outsiders": 8832
+    },
+    {
+      "inputs": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ],
+      "family_signatures": 384,
+      "indistinguishable_outsiders": 1920
+    }
+  ],
+  "policies": {
+    "uniform": {
+      "order": [
+        0,
+        4,
+        1,
+        5,
+        2,
+        6
+      ],
+      "inside": {
+        "6": 384
+      },
+      "outside": {
+        "2": 34560,
+        "4": 4608,
+        "6": 768
+      },
+      "objective": 94464,
+      "weight": 1
+    },
+    "balanced": {
+      "order": [
+        0,
+        4,
+        1,
+        5,
+        2,
+        6
+      ],
+      "inside": {
+        "6": 384
+      },
+      "outside": {
+        "2": 34560,
+        "4": 4608,
+        "6": 768
+      },
+      "objective": 331776,
+      "weight": 104
+    },
+    "minimax": {
+      "order": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "inside": {
+        "6": 384
+      },
+      "outside": {
+        "2": 5760,
+        "3": 11520,
+        "4": 18432,
+        "5": 3456,
+        "6": 768
+      },
+      "objective": 6,
+      "weight": 1
+    },
+    "lamp_off_first": {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "inside": {
+        "7": 384
+      },
+      "outside": {
+        "2": 5760,
+        "3": 11520,
+        "4": 13824,
+        "5": 6912,
+        "6": 1536,
+        "7": 384
+      }
+    },
+    "paired_first": {
+      "order": [
+        0,
+        4,
+        1,
+        5,
+        2,
+        6,
+        3,
+        7
+      ],
+      "inside": {
+        "6": 384
+      },
+      "outside": {
+        "2": 34560,
+        "4": 4608,
+        "6": 768
+      }
+    }
+  }
+}
